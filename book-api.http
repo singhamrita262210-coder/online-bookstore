@@ -1,0 +1,4 @@
+</> HTTP
+### Get all books
+GET http://localhost:8080/api/books
+//Authorization: Basic user 23a419aa-cdb9-4dcb-84b6-dd8f51a9e5f7
